@@ -2,8 +2,9 @@ Welcome to the ecommerce wiki!
 
 Project folder structure
 
-/
+
 /server - contains python tornado app
+
 /client
 
 
