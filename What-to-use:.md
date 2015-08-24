@@ -4,6 +4,7 @@ Tornado Boilerplate: https://github.com/bueda/tornado-boilerplate
 List of tornado libs: https://github.com/tornadoweb/tornado/wiki/Links
 
 Momoko for PostgreSQL async io: https://github.com/FSX/momoko
+Used psycopg(PostgreSQL driver) : data types http://initd.org/psycopg/docs/extras.html
 
 Node: Server-Side-Rendering(React.js) SSR:
 https://www.beaconreader.com/beacon-engineering-blog/rendering-react
