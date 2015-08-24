@@ -12,3 +12,6 @@ https://github.com/zjjw/react-ssr-demo
 
 Nginx setup for social sites link insert 
 http://eshlox.net/2014/09/29/javascript-nginx-and-prerenderio/
+
+Cassandra NoSQL
+https://groups.google.com/forum/#!topic/python-tornado/gRtVJYwF0FU
