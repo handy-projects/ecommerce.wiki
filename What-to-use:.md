@@ -1,0 +1,13 @@
+Server API
+Tornado Boilerplate: https://github.com/bueda/tornado-boilerplate
+
+List of tornado libs: https://github.com/tornadoweb/tornado/wiki/Links
+
+Momoko for PostgreSQL async io: https://github.com/FSX/momoko
+
+Node: Server-Side-Rendering(React.js) SSR:
+https://www.beaconreader.com/beacon-engineering-blog/rendering-react
+https://github.com/zjjw/react-ssr-demo
+
+Nginx setup for social sites link insert 
+http://eshlox.net/2014/09/29/javascript-nginx-and-prerenderio/
