@@ -15,3 +15,5 @@ http://eshlox.net/2014/09/29/javascript-nginx-and-prerenderio/
 
 Cassandra NoSQL
 https://groups.google.com/forum/#!topic/python-tornado/gRtVJYwF0FU
+
+Python multithreaded, multiprocess, queue http://www.toptal.com/python/beginners-guide-to-concurrency-and-parallelism-in-python
