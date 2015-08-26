@@ -21,3 +21,5 @@ Python multithreaded, multiprocess, queue http://www.toptal.com/python/beginners
 Blocking io tornado Nguni workaround http://www.peterbe.com/plog/worrying-about-io-blocking
 
 Tornado momoko and dao example http://www.maigfrga.ntweb.co/asynchronous-database-code-tornado-and-postgresql/
+
+![](http://i.imgur.com/hxSSkbu.png)
