@@ -2,3 +2,5 @@ Useful link:
  - http://jmfurlott.com/tutorial-setting-up-a-simple-isomorphic-react-app/
  - http://stackoverflow.com/questions/28553904/client-routing-using-react-router-and-server-side-routing
  - http://stackoverflow.com/questions/25983001/strategies-for-server-side-rendering-of-asynchronously-initialized-react-js-comp
+ - https://github.com/insin/isomorphic-lab
+ - https://github.com/jmfurlott/react-isomorphic-boilerplate
