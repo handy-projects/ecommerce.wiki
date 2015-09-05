@@ -6,3 +6,7 @@ Useful link:
  - https://github.com/jmfurlott/react-isomorphic-boilerplate
  - http://ponyfoo.com/articles/universal-react-babel
  - http://ponyfoo.com/articles/universal-routing-react-es6
+
+
+React Isomorphic example with Fluxible
+ - https://github.com/gpbl/isomorphic500(Current use as template for front_end)
