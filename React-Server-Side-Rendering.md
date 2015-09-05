@@ -4,3 +4,5 @@ Useful link:
  - http://stackoverflow.com/questions/25983001/strategies-for-server-side-rendering-of-asynchronously-initialized-react-js-comp
  - https://github.com/insin/isomorphic-lab
  - https://github.com/jmfurlott/react-isomorphic-boilerplate
+ - http://ponyfoo.com/articles/universal-react-babel
+ - http://ponyfoo.com/articles/universal-routing-react-es6
